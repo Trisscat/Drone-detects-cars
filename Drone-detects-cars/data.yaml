@@ -1,0 +1,10 @@
+train: ../images/train
+val: ../images/val
+test: ../images/test   
+ 
+# Classes
+nc: 3
+names:
+  0: car
+  1: truck
+  2: bus
